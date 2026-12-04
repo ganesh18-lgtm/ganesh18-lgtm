@@ -35,11 +35,11 @@
     ● Android Development (Kotlin + Compose)
     ● Offline-First Product Engineering
     ● Generative AI & Computer Vision
-    ● Web Development (React + Vite)
+    ● Full-Stack & Event-Driven Systems
     ● Cybersecurity & Cryptography
     ● 3D Modeling (Blender/Fusion 360)
 ══════════════════════════════════════
-  currently   : Building intelligent, accessible apps
+  currently   : Building apps and event-driven services
   email       : ganesh180208@gmail.com
 ╚══════════════════════════════════════╝
 ```
@@ -53,7 +53,7 @@
 
 <br/>
 
-<img src="./profile/mission-control.svg" width="100%" alt="Animated ShelfLife AI mission control widget"/>
+<img src="./profile/mission-control.svg" width="100%" alt="Animated BharatCore project focus widget"/>
 
 </td>
 </tr>
@@ -82,6 +82,17 @@
 </div>
 
 <p align="center">
+  <b>Backend & Event-Driven Systems</b><br/>
+  <img src="https://img.shields.io/badge/PHP_8.3-Laravel_11-777bb4?style=flat-square&logo=laravel&logoColor=white" alt="PHP and Laravel">&nbsp;
+  <img src="https://img.shields.io/badge/C%23-.NET_8-512bd4?style=flat-square&logo=dotnet&logoColor=white" alt="C sharp and .NET">&nbsp;
+  <img src="https://img.shields.io/badge/ASP.NET_Core-Web_API-512bd4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core">&nbsp;
+  <img src="https://img.shields.io/badge/PostgreSQL-16-4169e1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">&nbsp;
+  <img src="https://img.shields.io/badge/Redis-Cache_%26_Queues-dc382d?style=flat-square&logo=redis&logoColor=white" alt="Redis">&nbsp;
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ed?style=flat-square&logo=docker&logoColor=white" alt="Docker Compose">&nbsp;
+  <img src="https://img.shields.io/badge/n8n-Queue_Workflows-ea4b71?style=flat-square&logo=n8n&logoColor=white" alt="n8n">
+</p>
+
+<p align="center">
   <b>IBM & Infrastructure</b><br/>
   <img src="https://img.shields.io/badge/IBM-1261FE?style=flat-square&logo=ibm&logoColor=white" alt="IBM">&nbsp;
   <img src="https://img.shields.io/badge/LinuxONE-1261FE?style=flat-square&logo=ibm&logoColor=white" alt="LinuxONE">&nbsp;
@@ -90,7 +101,7 @@
 </p>
 
 <p align="center">
-  <sub>Also exploring: CameraX · Google ML Kit · Dagger Hilt · Room offline persistence · IoT development boards · cryptography · computer vision · linear algebra · machine learning</sub>
+  <sub>Also exploring: CameraX · Google ML Kit · Dagger Hilt · Room offline persistence · IoT development boards · cryptography · computer vision · linear algebra · machine learning · event-driven architecture</sub>
 </p>
 
 <img src="./profile/flow-divider.svg" width="100%" alt="Animated data flow divider"/>
@@ -100,10 +111,10 @@
 ## 📊 &nbsp;GitHub Analytics
 
 <div align="center">
-  <img src="./profile/github-signal-dashboard.svg" width="100%" alt="Animated GitHub signal dashboard showing language telemetry and activity pulse"/>
+  <img src="./profile/github-signal-dashboard.svg" width="100%" alt="Animated overview of repository technologies and project areas"/>
 </div>
 
-> Live repository cards are refreshed by GitHub Actions; this dashboard adds a visual layer for the language and contribution signals.
+> GitHub stats cards are refreshed by Actions; this custom dashboard is a visual overview of technologies and project areas found in my repositories, not live language percentages.
 
 <img src="./profile/flow-divider.svg" width="100%" alt="Animated data flow divider"/>
 
@@ -206,6 +217,23 @@ Repository work includes lane detection with Hough Transform, Haar-cascade face 
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧾 &nbsp;BharatCore
+> *Event-driven e-commerce and Indian GST billing*
+
+Polyglot platform with a React/TypeScript storefront, Laravel/PHP order service, and .NET 8 billing API, using PostgreSQL, Redis, and n8n workflows.
+
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/ganesh18-lgtm/event-driven-order-gst-billing)
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)](https://github.com/ganesh18-lgtm/event-driven-order-gst-billing)
+[![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://github.com/ganesh18-lgtm/event-driven-order-gst-billing)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://github.com/ganesh18-lgtm/event-driven-order-gst-billing)
+
+[![Explore](https://img.shields.io/badge/Explore%20Repository-e63946?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ganesh18-lgtm/event-driven-order-gst-billing)
+
+</td>
+</tr>
 </table>
 
 <img src="./profile/flow-divider.svg" width="100%" alt="Animated data flow divider"/>
@@ -266,9 +294,10 @@ Repository work includes lane detection with Hough Transform, Haar-cascade face 
 |:---|:---|
 | **Android engineering** | Kotlin, Jetpack Compose, Material 3, Room/SQLite, Hilt, offline-first architecture |
 | **Generative AI & computer vision** | Gemini AI, CameraX, Google ML Kit, OpenCV, lane detection, face detection |
-| **Web development** | React, Vite, JavaScript, TypeScript, HTML, CSS, responsive interfaces, interactive motion |
+| **Web development** | React, Vite, JavaScript, TypeScript, Tailwind CSS, HTML, CSS, responsive interfaces, interactive motion |
+| **Backend & event-driven systems** | PHP 8.3/Laravel 11, C#/.NET 8/ASP.NET Core, PostgreSQL, Redis, n8n, Docker Compose, transactional outbox, service-separated data |
 | **Programming fundamentals** | Python modules, C programming, linear algebra, regression, matrix algorithms |
-| **Cybersecurity & cryptography** | Caesar, Vigenere, Hill, Rail Fence, DES, AES, RSA, Diffie-Hellman, ECC, ElGamal |
+| **Cybersecurity & cryptography coursework** | Caesar, Vigenere, Hill, Rail Fence, DES, AES, RSA, Diffie-Hellman, ECC, ElGamal; introductory C hash and MAC exercises ([forked hash repo](https://github.com/ganesh18-lgtm/EX-NO14-HASH-ALGORITHM), [forked MAC repo](https://github.com/ganesh18-lgtm/EX-NO-13-MESSAGE-AUTHENTICATION-CODE-MAC)) |
 | **Systems & embedded** | Linux, Ubuntu, Parrot OS, IBM LinuxONE, processes, IPC, shared memory, pipes, semaphores, IoT boards, VHDL logic |
 | **Creative technology** | Blender, Fusion 360, Unreal Engine, Stitch, Lovable, Figma, 3D modelling, game experiments, UX-focused visual design |
 
